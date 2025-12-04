@@ -1,3 +1,4 @@
+Execution time statistics for the deadlock detection problem.
 Filename,Places,Transitions,ILP Check,Status,Time (s),Deadlock Details
 input.pnml,10,12,False,NO DEADLOCK (ILP),0.0031,
 input10.pnml,8,12,False,NO DEADLOCK (ILP),0.0020,
