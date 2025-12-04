@@ -1,22 +1,22 @@
-Filename,Places,Transitions,ILP Check,Status,Time (s),Deadlock Details
-input.pnml,10,12,False,NO DEADLOCK (ILP),0.0060,
-input10.pnml,8,12,False,NO DEADLOCK (ILP),0.0033,
-input2.pnml,7,6,False,NO DEADLOCK (ILP),0.0020,
-"input3.pnml,8,16,True,DEADLOCK FOUND,0.0043,""['p_cancelled']"""
-"input4.pnml,20,16,True,DEADLOCK FOUND,0.0040,""['p_ord_done', 'p_pay_settled', 'p_picked', 'p_delivered']"""
-input6.pnml,24,30,False,NO DEADLOCK (ILP),0.0000,
-large_dining_5phil.pnml,15,10,False,NO DEADLOCK (ILP),0.0000,
-large_dining_6phil.pnml,18,12,False,NO DEADLOCK (ILP),0.0000,
-"large_parallel_4x5.pnml,20,16,True,DEADLOCK FOUND,0.0119,""['p0_s4', 'p1_s4', 'p2_s4', 'p3_s4']"""
+﻿"Filename,Places,Transitions,ILP Check,Status,Time (s),Deadlock Details"
+"input.pnml,10,12,False,NO DEADLOCK (ILP),0.0031,"
+"input10.pnml,8,12,False,NO DEADLOCK (ILP),0.0020,"
+"input2.pnml,7,6,False,NO DEADLOCK (ILP),0.0008,"
+"input3.pnml,8,16,True,DEADLOCK FOUND,0.0041,""['p_cancelled']"""
+"input4.pnml,20,16,True,DEADLOCK FOUND,0.0030,""['p_ord_done', 'p_pay_settled', 'p_picked', 'p_delivered']"""
+"input6.pnml,24,30,False,NO DEADLOCK (ILP),0.0000,"
+"large_dining_5phil.pnml,15,10,False,NO DEADLOCK (ILP),0.0000,"
+"large_dining_6phil.pnml,18,12,False,NO DEADLOCK (ILP),0.0000,"
+"large_parallel_4x5.pnml,20,16,True,DEADLOCK FOUND,0.0018,""['p0_s4', 'p1_s4', 'p2_s4', 'p3_s4']"""
 "large_parallel_5x4.pnml,20,15,True,DEADLOCK FOUND,0.0033,""['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3']"""
 "large_parallel_5x5.pnml,25,20,True,DEADLOCK FOUND,0.0020,""['p0_s4', 'p1_s4', 'p2_s4', 'p3_s4', 'p4_s4']"""
 "large_parallel_6x4.pnml,24,18,True,DEADLOCK FOUND,0.0023,""['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3']"""
-"large_parallel_7x4.pnml,28,21,True,DEADLOCK FOUND,0.0020,""['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3', 'p6_s3']"""
-"large_parallel_8x4.pnml,32,24,True,DEADLOCK FOUND,0.0023,""['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3', 'p6_s3', 'p7_s3']"""
-"large_parallel_9x4.pnml,36,27,True,DEADLOCK FOUND,0.0014,""['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3', 'p6_s3', 'p7_s3', 'p8_s3']"""
-mixed_stress.pnml,15,20,False,NO DEADLOCK (ILP),0.0000,
-parallel.pnml,12,12,False,NO DEADLOCK (ILP),0.0000,
-readarc.pnml,8,10,False,NO DEADLOCK (ILP),0.0000,
-ring.pnml,8,8,False,NO DEADLOCK (ILP),0.0010,
-selfloop.pnml,10,6,False,NO DEADLOCK (ILP),0.0000,
-source_sink.pnml,12,16,False,NO DEADLOCK (ILP),0.0000,
+"large_parallel_7x4.pnml,28,21,True,DEADLOCK FOUND,0.0030,""['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3', 'p6_s3']"""
+"large_parallel_8x4.pnml,32,24,True,DEADLOCK FOUND,0.0037,""['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3', 'p6_s3', 'p7_s3']"""
+"large_parallel_9x4.pnml,36,27,True,DEADLOCK FOUND,0.0048,""['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3', 'p6_s3', 'p7_s3', 'p8_s3']"""
+"mixed_stress.pnml,15,20,False,NO DEADLOCK (ILP),0.0000,"
+"parallel.pnml,12,12,False,NO DEADLOCK (ILP),0.0000,"
+"readarc.pnml,8,10,False,NO DEADLOCK (ILP),0.0000,"
+"ring.pnml,8,8,False,NO DEADLOCK (ILP),0.0010,"
+"selfloop.pnml,10,6,False,NO DEADLOCK (ILP),0.0000,"
+"source_sink.pnml,12,16,False,NO DEADLOCK (ILP),0.0000,"
