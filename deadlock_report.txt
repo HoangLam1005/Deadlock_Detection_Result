@@ -35,7 +35,7 @@ large_parallel_7x4.pnml             | 28/21        | True       | DEADLOCK FOUND
 large_parallel_8x4.pnml             | 32/24        | True       | DEADLOCK FOUND       | 0.0048s
    >>> Deadlock State: ['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3', 'p6_s3', 'p7_s3']
 ----------------------------------------------------------------------------------------------------
-large_parallel_9x4.pnml             | 36/27        | True       | DEADLOCK FOUND       | 0.0014s
+large_parallel_9x4.pnml             | 36/27        | True       | DEADLOCK FOUND       | 0.0055s
    >>> Deadlock State: ['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3', 'p6_s3', 'p7_s3', 'p8_s3']
 ----------------------------------------------------------------------------------------------------
 mixed_stress.pnml                   | 15/20        | False      | NO DEADLOCK (ILP)    | 0.0000s
