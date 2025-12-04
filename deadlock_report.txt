@@ -1,0 +1,54 @@
+====================================================================================================
+DEADLOCK DETECTION BENCHMARK REPORT
+Algorithm: Hybrid (ILP Filtering + BDD Verification)
+====================================================================================================
+
+FILE NAME                           | SIZE (P/T)   | ILP        | STATUS               | TIME
+----------------------------------------------------------------------------------------------------
+input.pnml                          | 10/12        | False      | NO DEADLOCK (ILP)    | 0.0060s
+input10.pnml                        | 8/12         | False      | NO DEADLOCK (ILP)    | 0.0033s
+input2.pnml                         | 7/6          | False      | NO DEADLOCK (ILP)    | 0.0020s
+input3.pnml                         | 8/16         | True       | DEADLOCK FOUND       | 0.0043s
+   >>> Deadlock State: ['p_cancelled']
+----------------------------------------------------------------------------------------------------
+input4.pnml                         | 20/16        | True       | DEADLOCK FOUND       | 0.0040s
+   >>> Deadlock State: ['p_ord_done', 'p_pay_settled', 'p_picked', 'p_delivered']
+----------------------------------------------------------------------------------------------------
+input6.pnml                         | 24/30        | False      | NO DEADLOCK (ILP)    | 0.0000s
+large_dining_5phil.pnml             | 15/10        | False      | NO DEADLOCK (ILP)    | 0.0000s
+large_dining_6phil.pnml             | 18/12        | False      | NO DEADLOCK (ILP)    | 0.0000s
+large_parallel_4x5.pnml             | 20/16        | True       | DEADLOCK FOUND       | 0.0119s
+   >>> Deadlock State: ['p0_s4', 'p1_s4', 'p2_s4', 'p3_s4']
+----------------------------------------------------------------------------------------------------
+large_parallel_5x4.pnml             | 20/15        | True       | DEADLOCK FOUND       | 0.0033s
+   >>> Deadlock State: ['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3']
+----------------------------------------------------------------------------------------------------
+large_parallel_5x5.pnml             | 25/20        | True       | DEADLOCK FOUND       | 0.0020s
+   >>> Deadlock State: ['p0_s4', 'p1_s4', 'p2_s4', 'p3_s4', 'p4_s4']
+----------------------------------------------------------------------------------------------------
+large_parallel_6x4.pnml             | 24/18        | True       | DEADLOCK FOUND       | 0.0023s
+   >>> Deadlock State: ['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3']
+----------------------------------------------------------------------------------------------------
+large_parallel_7x4.pnml             | 28/21        | True       | DEADLOCK FOUND       | 0.0020s
+   >>> Deadlock State: ['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3', 'p6_s3']
+----------------------------------------------------------------------------------------------------
+large_parallel_8x4.pnml             | 32/24        | True       | DEADLOCK FOUND       | 0.0023s
+   >>> Deadlock State: ['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3', 'p6_s3', 'p7_s3']
+----------------------------------------------------------------------------------------------------
+large_parallel_9x4.pnml             | 36/27        | True       | DEADLOCK FOUND       | 0.0014s
+   >>> Deadlock State: ['p0_s3', 'p1_s3', 'p2_s3', 'p3_s3', 'p4_s3', 'p5_s3', 'p6_s3', 'p7_s3', 'p8_s3']
+----------------------------------------------------------------------------------------------------
+mixed_stress.pnml                   | 15/20        | False      | NO DEADLOCK (ILP)    | 0.0000s
+parallel.pnml                       | 12/12        | False      | NO DEADLOCK (ILP)    | 0.0000s
+readarc.pnml                        | 8/10         | False      | NO DEADLOCK (ILP)    | 0.0000s
+ring.pnml                           | 8/8          | False      | NO DEADLOCK (ILP)    | 0.0010s
+selfloop.pnml                       | 10/6         | False      | NO DEADLOCK (ILP)    | 0.0000s
+source_sink.pnml                    | 12/16        | False      | NO DEADLOCK (ILP)    | 0.0000s
+
+====================================================================================================
+SUMMARY:
+Total Files: 17
+Structurally Live (ILP Rejected): 10
+Potential Deadlocks Verified: 7
+Actual Deadlocks Found: 7
+====================================================================================================
