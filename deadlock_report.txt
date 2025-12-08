@@ -46,9 +46,3 @@ selfloop.pnml                       | 10/6         | False      | NO DEADLOCK (I
 source_sink.pnml                    | 12/16        | False      | NO DEADLOCK (ILP)    | 0.0000s
 
 ====================================================================================================
-SUMMARY:
-Total Files: 17
-Structurally Live (ILP Rejected): 10
-Potential Deadlocks Verified: 7
-Actual Deadlocks Found: 7
-====================================================================================================
